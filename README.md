@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Haryshwa Nair, cybersecurity engineer. Bots are trying passwords on servers they've never seen. I put one out there as bait, to watch them." width="100%">
+  <img src="header.svg" alt="Haryshwa Nair, cybersecurity engineer. Bots are trying passwords on servers they've never seen. I put one out there as bait, to watch them." width="100%">
 </p>
 
 <p align="center">
